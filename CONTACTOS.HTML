@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos e Disponibilidade</title>
+    <link rel="stylesheet" href="STYLE.CSS">
+</head>
+<body>
+
+    <header class="topo">
+        <nav class="menu">
+            <a href="SHARTON.HTML">Página Inicial</a>
+            <a href="SOBRE.HTML">Sobre Mim</a>
+            <a href="SERVICO.HTML">Habilidades & Serviços</a>
+            <a href="CONTACTOS.HTML" class="ativo">Contactos</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>CONTACTO</h1>
+        <p class="subtitulo">Disponível para oportunidades de trabalho e desenvolvimento profissional.</p>
+        <hr class="divisor">
+
+        <div class="info-contacto">
+            <p><strong>Telefone:</strong> +258 85 394 9536</p>
+            <p><strong>WhatsApp:</strong> +258 85 394 9536</p>
+            <p><strong>Localização:</strong> Maputo, Moçambique</p>
+        </div>
+
+        <hr class="divisor">
+
+        <h2>HORÁRIO DE DISPONIBILIDADE</h2>
+        <table class="tabela-horario">
+            <thead>
+                <tr>
+                    <th>Dia da Semana</th>
+                    <th>Manhã</th>
+                    <th>Tarde</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Segunda a Quarta</td>
+                    <td>08:00 - 12:00</td>
+                    <td>14:00 - 17:30</td>
+                </tr>
+                <tr>
+                    <td>Quinta e Sexta</td>
+                    <td>08:00 - 12:00</td>
+                    <td>14:00 - 17:00</td>
+                </tr>
+                <tr>
+                    <td>Sábado</td>
+                    <td>08:30 - 12:30</td>
+                    <td>Apenas Urgências</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <hr class="divisor">
+
+        <h2>ENVIE UMA MENSAGEM</h2>
+        <form class="formulario-contacto" action="#" method="post">
+            <label for="nome">Nome Completo:</label>
+            <input type="text" id="nome" name="nome" placeholder="Escreva o seu nome" required>
+
+            <label for="email">E-mail ou Telefone:</label>
+            <input type="text" id="email" name="email" placeholder="Exemplo: cliente@email.com" required>
+
+            <label for="assunto">Tipo de Serviço:</label>
+            <input type="text" id="assunto" name="assunto" placeholder="Ex: Manutenção, Redes, Formatação">
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Descreva o problema ou pedido..." required></textarea>
+
+            <button type="submit" class="botao">Enviar Mensagem</button>
+        </form>
+
+        <br>
+        <a href="SHARTON.HTML" class="botao botao-secundario">Voltar à Página Principal</a>
+    </main>
+
+    <footer class="rodape">
+        <p>&copy; 2026 - Portfólio de Suporte Informático</p>
+    </footer>
+
+</body>
+</html>
